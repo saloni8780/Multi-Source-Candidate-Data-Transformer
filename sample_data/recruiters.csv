@@ -1,0 +1,4 @@
+name,email,phone,current_company,title
+Priya Sharma,priya.s@gmail.com,98765 43210,Google,SWE II
+Arjun Mehta,,not-a-real-phone,,Backend Engineer
+,missing-name@nowhere.com,1234567890,Acme Corp,Intern

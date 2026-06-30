@@ -1,0 +1,71 @@
+{
+  "candidates": [
+    {
+      "full_name": "Priya Sharma",
+      "primary_email": "priya.s@gmail.com",
+      "phone": "+919876543210",
+      "skills": null,
+      "overall_confidence": 0.611
+    },
+    {
+      "full_name": "Arjun Mehta",
+      "primary_email": null,
+      "phone": null,
+      "skills": null,
+      "overall_confidence": 0.306
+    },
+    {
+      "full_name": "Saloni Kumari",
+      "primary_email": "salonik20202020@gmail.com",
+      "phone": "+918849504580",
+      "skills": [
+        "BeautifulSoup",
+        "C",
+        "CSS",
+        "Django",
+        "DjangoRESTFramework",
+        "FastAPI",
+        "Git",
+        "HTML",
+        "JavaScript",
+        "LangChain",
+        "LangGraph",
+        "Matplotlib",
+        "MySQL",
+        "Node.js",
+        "Pandas",
+        "Postman",
+        "Python",
+        "RESTAPI",
+        "React",
+        "Three.js",
+        "n8n"
+      ],
+      "overall_confidence": 0.382
+    },
+    {
+      "full_name": "The Octocat",
+      "primary_email": null,
+      "phone": null,
+      "skills": [
+        "CSS",
+        "HTML",
+        "Ruby"
+      ],
+      "overall_confidence": 0.301
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": []
+  },
+  "meta": {
+    "sources_used": [
+      "csv",
+      "github",
+      "resume"
+    ],
+    "fallback_matches": 0,
+    "candidate_count": 4
+  }
+}

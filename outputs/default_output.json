@@ -1,0 +1,312 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "853ee9dcf701",
+      "full_name": "Priya Sharma",
+      "emails": [
+        "priya.s@gmail.com"
+      ],
+      "phones": [
+        "+919876543210"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null
+      },
+      "links": {
+        "linkedin": null,
+        "github": null,
+        "portfolio": null,
+        "other": []
+      },
+      "headline": null,
+      "years_experience": 7,
+      "skills": [
+        {
+          "name": "JavaScript",
+          "confidence": 0.45,
+          "sources": [
+            "resume"
+          ]
+        },
+        {
+          "name": "Machine Learning",
+          "confidence": 0.45,
+          "sources": [
+            "resume"
+          ]
+        },
+        {
+          "name": "Python",
+          "confidence": 0.45,
+          "sources": [
+            "resume"
+          ]
+        },
+        {
+          "name": "React",
+          "confidence": 0.45,
+          "sources": [
+            "resume"
+          ]
+        },
+        {
+          "name": "SQL",
+          "confidence": 0.45,
+          "sources": [
+            "resume"
+          ]
+        }
+      ],
+      "experience": [
+        {
+          "title": "Senior Software Engineer",
+          "company": "Google",
+          "start": "2022-06",
+          "end": "present",
+          "summary": null
+        },
+        {
+          "title": "Software Engineer",
+          "company": "Flipkart",
+          "start": "2019-07",
+          "end": "2022-05",
+          "summary": null
+        }
+      ],
+      "education": [
+        {
+          "institution": "IIT Delhi",
+          "degree": "B.Tech",
+          "field": "Computer Science",
+          "end_year": "2019"
+        }
+      ],
+      "provenance": [
+        {
+          "field": "full_name",
+          "source": "csv",
+          "method": "verbatim"
+        },
+        {
+          "field": "emails[]",
+          "source": "csv",
+          "method": "verbatim"
+        },
+        {
+          "field": "emails[]",
+          "source": "resume",
+          "method": "regex_match"
+        },
+        {
+          "field": "phones[]",
+          "source": "csv",
+          "method": "verbatim"
+        },
+        {
+          "field": "phones[]",
+          "source": "resume",
+          "method": "regex_match"
+        },
+        {
+          "field": "skills[Python]",
+          "source": "resume",
+          "method": "merged"
+        },
+        {
+          "field": "skills[JavaScript]",
+          "source": "resume",
+          "method": "merged"
+        },
+        {
+          "field": "skills[React]",
+          "source": "resume",
+          "method": "merged"
+        },
+        {
+          "field": "skills[SQL]",
+          "source": "resume",
+          "method": "merged"
+        },
+        {
+          "field": "skills[Machine Learning]",
+          "source": "resume",
+          "method": "merged"
+        },
+        {
+          "field": "experience[]",
+          "source": "csv",
+          "method": "verbatim"
+        },
+        {
+          "field": "experience[]",
+          "source": "resume",
+          "method": "regex_match"
+        },
+        {
+          "field": "education[]",
+          "source": "resume",
+          "method": "regex_match"
+        }
+      ],
+      "overall_confidence": 0.724
+    },
+    {
+      "candidate_id": "ed6eb2f3c1b0",
+      "full_name": "Arjun Mehta",
+      "emails": [],
+      "phones": [],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": null
+      },
+      "links": {
+        "linkedin": null,
+        "github": null,
+        "portfolio": null,
+        "other": []
+      },
+      "headline": null,
+      "years_experience": null,
+      "skills": [],
+      "experience": [
+        {
+          "title": "Backend Engineer",
+          "company": null,
+          "start": null,
+          "end": "present",
+          "summary": null
+        }
+      ],
+      "education": [],
+      "provenance": [
+        {
+          "field": "full_name",
+          "source": "csv",
+          "method": "verbatim"
+        },
+        {
+          "field": "experience[]",
+          "source": "csv",
+          "method": "verbatim"
+        }
+      ],
+      "overall_confidence": 0.306
+    },
+    {
+      "candidate_id": "4c1938381376",
+      "full_name": "Qianyu Yang",
+      "emails": [],
+      "phones": [],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "JP"
+      },
+      "links": {
+        "linkedin": null,
+        "github": "https://github.com/qianyu15",
+        "portfolio": "https://qianyu15.github.io",
+        "other": []
+      },
+      "headline": "AIにコードを書かせて動かなかったらAIに怒鳴ります\r\n修正はしないけどバグ修正はAI外注\r\nプロジェクトは思いついた時しか作らない\r\n好きなUIはだいたいCRT風(レトロオタク)",
+      "years_experience": null,
+      "skills": [
+        {
+          "name": "HTML",
+          "confidence": 0.637,
+          "sources": [
+            "github"
+          ]
+        },
+        {
+          "name": "JavaScript",
+          "confidence": 0.637,
+          "sources": [
+            "github"
+          ]
+        },
+        {
+          "name": "Shell",
+          "confidence": 0.637,
+          "sources": [
+            "github"
+          ]
+        }
+      ],
+      "experience": [
+        {
+          "title": null,
+          "company": "趣味",
+          "start": null,
+          "end": "present",
+          "summary": null
+        }
+      ],
+      "education": [],
+      "provenance": [
+        {
+          "field": "full_name",
+          "source": "github",
+          "method": "api_field"
+        },
+        {
+          "field": "headline",
+          "source": "github",
+          "method": "api_field"
+        },
+        {
+          "field": "location.country",
+          "source": "github",
+          "method": "heuristic"
+        },
+        {
+          "field": "skills[HTML]",
+          "source": "github",
+          "method": "merged"
+        },
+        {
+          "field": "skills[JavaScript]",
+          "source": "github",
+          "method": "merged"
+        },
+        {
+          "field": "skills[Shell]",
+          "source": "github",
+          "method": "merged"
+        },
+        {
+          "field": "experience[]",
+          "source": "github",
+          "method": "heuristic"
+        },
+        {
+          "field": "links.github",
+          "source": "github",
+          "method": "api_field"
+        },
+        {
+          "field": "links.portfolio",
+          "source": "github",
+          "method": "api_field"
+        }
+      ],
+      "overall_confidence": 0.376
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": []
+  },
+  "meta": {
+    "sources_used": [
+      "csv",
+      "github",
+      "resume"
+    ],
+    "fallback_matches": 0,
+    "candidate_count": 3
+  }
+}
